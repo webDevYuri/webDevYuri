@@ -75,13 +75,6 @@
   </tr>
 </table>
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WebDevYuri&layout=compact&theme=tokyonight&border_color=5340ff" alt="Top Languages" style='height: 200px;' />
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=WebDevYuri&theme=tokyonight&border=5340ff" alt="GitHub Streak" style='height: 200px;' />
-</div>
 
 
 <div align="center" style='margin-top: 20px'>
