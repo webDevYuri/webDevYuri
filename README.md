@@ -3,11 +3,11 @@
   
   # Yuri Gonzaga
   
-  <p><em>Full-stack Web Developer | Philippines</em></p>
+  <p><em>Full-Stack Developer | Philippines</em></p>
   
   <p>"Courage over fear, faith over doubt."</p>
   
-  <a href="https://my-portfolio-hazel-tau-19.vercel.app/" target="_blank">
+  <a href="https://yurigonzaga.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/yuri-gonzaga-a323642b7/" target="_blank">
@@ -27,10 +27,9 @@
 
 <img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="200">
 
-- 🌟 22-year-old Full-stack Web Developer based in Nueva Ecija, Philippines
-- 💼 Focused on creating responsive and user-friendly web applications
-- 🚀 Always eager to improve my skills
-- 📫 Reach me at: **gonzagayuri760@gmail.com**
+Full-stack developer delivering responsive, user-centric web applications. Specialized in modern frontend frameworks and scalable backend architectures. Based in Nueva Ecija, Philippines.
+
+**📫 Contact:** gonzagayuri760@gmail.com
 
 <br clear="right"/>
 
@@ -43,46 +42,51 @@
     <td valign="top" width="33%">
       <h3 align="center">Frontend</h3>
       <div align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native" />
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue.js" />
         <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
         <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" alt="Vue.js" />
       </div>
     </td>
     <td valign="top" width="33%">
       <h3 align="center">Backend</h3>
       <div align="center">
         <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-        <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=asp-dot-net&logoColor=white" alt="ASP.NET" />
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="MSSQL" />
+        <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+        <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="MSSQL" />
       </div>
     </td>
     <td valign="top" width="33%">
       <h3 align="center">Tools</h3>
       <div align="center">
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
         <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
         <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
         <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code" />
-        <img src="https://img.shields.io/badge/Visual%20Studio%202022-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" alt="Visual Studio 2022" />
+        <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" alt="Visual Studio" />
         <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" alt="Photoshop" />
       </div>
     </td>
   </tr>
 </table>
 
-
-
 <div align="center" style='margin-top: 20px'>
-  <img src="https://ghchart.rshah.org/5340ff/WebDevYuri" alt="Yuri's Contribution Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/5340ff/WebDevYuri" alt="Contribution Graph" width="100%" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=5340ff&height=100&section=footer" width="100%" />
 
 <div align="center">
-  <h4>💬 Let's connect and build something amazing together!</h4>
+  <h4>Let's build something exceptional together</h4>
 </div>
