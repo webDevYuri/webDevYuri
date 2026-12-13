@@ -1,92 +1,68 @@
-<div align="center">
-  <img src="Yuri.jpg" alt="Yuri Gonzaga" width="200" style="border-radius:50%; border: 3px solid #5340ff;" />
-  
-  # Yuri Gonzaga
-  
-  <p><em>Full-Stack Developer | Philippines</em></p>
-  
-  <p>"Courage over fear, faith over doubt."</p>
-  
-  <a href="https://yurigonzaga.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/yuri-gonzaga-a323642b7/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/Yurigonzaga.04/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="mailto:gonzagayuri760@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5340ff&height=100&section=header" width="100%" />
-
-## 👨‍💻 About Me
-
-<img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="200">
-
-Full-stack developer delivering responsive, user-centric web applications. Specialized in modern frontend frameworks and scalable backend architectures. Based in Nueva Ecija, Philippines.
-
-**📫 Contact:** gonzagayuri760@gmail.com
-
-<br clear="right"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5340ff&height=100&section=header&rotate=180" width="100%" />
-
-## 🛠️ Tech Stack
-
+<!-- Header card: portrait, identity, contact links -->
 <table>
   <tr>
-    <td valign="top" width="33%">
-      <h3 align="center">Frontend</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-        <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native" />
-        <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue.js" />
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-      </div>
+    <td width="200" align="center" valign="middle">
+      <img src="Yuri.jpg" alt="Portrait of Yuri Gonzaga" width="180">
     </td>
-    <td valign="top" width="33%">
-      <h3 align="center">Backend</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-        <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="MSSQL" />
-      </div>
+    <td valign="middle">
+      <h1>Yuri Gonzaga</h1>
+      <strong>Software Engineer</strong><br>
+      <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f5-1f1ed.png?v8" alt="Philippines flag" width="18"> Philippines<br>
+      <br>
+      I build end-to-end web systems and AI-powered features for real business workflows.
     </td>
-    <td valign="top" width="33%">
-      <h3 align="center">Tools</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code" />
-        <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" alt="Visual Studio" />
-        <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" alt="Photoshop" />
-      </div>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://yurigonzaga.dev/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+      <a href="https://www.linkedin.com/in/yuri-gonzaga-a323642b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
+      <a href="https://www.facebook.com/Yurigonzaga.04/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+      <a href="mailto:gonzagayuri760@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
     </td>
   </tr>
 </table>
 
-<div align="center" style='margin-top: 20px'>
-  <img src="https://ghchart.rshah.org/5340ff/WebDevYuri" alt="Contribution Graph" width="100%" />
-</div>
+## About
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5340ff&height=100&section=footer" width="100%" />
+I'm a software engineer who works end to end on a system: the public-facing website, the admin panel, the API, and the database. Alongside that, AI engineering is one of my specialties, building features on top of generative AI and connecting them to real applications.
 
-<div align="center">
-  <h4>Let's build something exceptional together</h4>
-</div>
+The systems I work on are private business applications, so my [portfolio](https://yurigonzaga.dev/) is the best place to learn more about what I've built and how I work.
+
+## What I work on
+
+- **End-to-end web systems:** public-facing websites, admin panels, APIs, and databases, built and connected as one system.
+- **Existing software:** improving and extending systems that are already in use, not only starting from scratch.
+- **Integrations:** connecting applications to third-party services and APIs.
+
+## AI engineering
+
+Beyond using AI tools to build faster, I build AI into the products themselves.
+
+- **Generative AI:** features powered by large language and generative models.
+- **Retrieval-augmented generation (RAG):** grounding model responses in an application's own data.
+- **LLM integration:** connecting models to real applications, APIs, and workflows.
+
+## How I work
+
+- **Start with the problem.** Before deciding how to build something, I work out what needs to improve for the people using it, and how data, permissions, and business rules connect behind the request.
+- **New projects: plan, then build end to end.** I map out the architecture and database first, break the work into manageable pieces, and settle dependencies and unclear requirements early. Then I build the API, admin panel, and public-facing site as one connected system, simple enough to extend later.
+- **Existing systems: understand first, change carefully.** I trace the flow through the interface, API, and database before changing anything, reuse what already works, and keep changes scoped so the code stays easy to follow.
+- **Check beyond the happy path.** A working screen is only the start. I test invalid input, missing data, failed requests, and actions a user shouldn't be allowed to take. For bugs, I find the cause, make a targeted fix, and re-test the original problem and what's related.
+- **Use AI with context, then review it.** Tools like Codex, Claude, Gemini, and DeepSeek work best when they get the requirement, relevant code, and constraints. I check what they produce against the system, validate the behavior, and own the result.
+
+## Tech stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend & Mobile** | `TypeScript` `JavaScript` `React` `React Native` `Next.js` `Angular` `Vue.js` `Tailwind CSS` `DaisyUI` `shadcn/ui` `Bootstrap` |
+| **Backend** | `Laravel` `PHP` `Node.js` `Express.js` `ASP.NET Core MVC` `C#` `Python` |
+| **Databases** | `MySQL` `MariaDB` `PostgreSQL` `Microsoft SQL Server (MSSQL)` `Redis` `Supabase` |
+| **Payments** | `Stripe` `Xendit` `PayMongo` |
+| **Tools & Platforms** | `Docker` `Git` `GitHub` `GitLab` `Postman` `Visual Studio Code` `Visual Studio` `Photoshop` |
+| **AI Tools** | `Codex` `Claude` `Gemini` `DeepSeek` |
+
+## Get in touch
+
+Have a project, role, or collaboration in mind? You're welcome to [email me](mailto:gonzagayuri760@gmail.com) or say hello on [LinkedIn](https://www.linkedin.com/in/yuri-gonzaga-a323642b7/).
+
+> Courage over fear, faith over doubt.
