@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td width="200" align="center" valign="middle">
-      <img src="Yuri.jpg" alt="Portrait of Yuri Gonzaga" width="180">
+      <img src="icon.png" alt="Portrait of Yuri Gonzaga" width="180">
     </td>
     <td valign="middle">
       <h1>Yuri Gonzaga</h1>
