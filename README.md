@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Yuri Gonzaga.jpg" alt="Yuri Gonzaga" width="200" style="border-radius:50%; border: 3px solid #5340ff;" />
+  <img src="Yuri.jpg" alt="Yuri Gonzaga" width="200" style="border-radius:50%; border: 3px solid #5340ff;" />
   
   # Yuri Gonzaga
   
